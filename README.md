@@ -11,13 +11,13 @@ Generates consistent Arabic microcopy — buttons, errors, loading states, valid
 Clone into your Cursor skills directory:
 
 ```bash
-git clone https://github.com/uxmohamed/faiz.git ~/.cursor/skills/faiz
+git clone https://github.com/heyhassn/faiz.git ~/.cursor/skills/faiz
 ```
 
 Or add it to your project for the whole team:
 
 ```bash
-git clone https://github.com/uxmohamed/faiz.git .cursor/skills/faiz
+git clone https://github.com/heyhassn/faiz.git .cursor/skills/faiz
 ```
 
 ## Usage
